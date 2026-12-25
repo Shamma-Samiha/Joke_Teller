@@ -17,7 +17,7 @@ body {
     align-items: center;
 
     background-image: url('./robot.gif');
-    background-size: contain;
+    background-size: auto 85%;
     background-position: left center;
     background-repeat: no-repeat;
 }
@@ -58,7 +58,7 @@ button, audio {
 
     .container {
         background-position: center center;
-        background-size: cover;
+        background-size: auto 75%;
     }
 
     button {
